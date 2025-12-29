@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LOGOS Auto Body Repair</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+  }
+
+  header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+
+  nav {
+    background: #c00000;
+    padding: 10px;
+    text-align: center;
+  }
+
+  nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .card h3 {
+    color: #c00000;
+  }
+
+  form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+  }
+
+  button {
+    background: #c00000;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #900000;
+  }
+
+  footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+  }
+
+  #result {
+    margin-top: 10px;
+    color: green;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>LOGOS AUTO BODY REPAIR</h1>
+  <p>Collision • Paint • Dent Repair</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="about">
+  <h2>About Us</h2>
+  <p>
+    LOGOS Auto Body Repair provides professional auto body repair,
+    paint services, and collision restoration. We bring your car back to life.
+  </p>
+</div>
+
+<div class="container" id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Collision Repair</h3>
+      <p>Accident damage repair and restoration.</p>
+    </div>
+    <div class="card">
+      <h3>Auto Painting</h3>
+      <p>High quality paint and refinishing.</p>
+    </div>
+    <div class="card">
+      <h3>Dent Removal</h3>
+      <p>Professional dent and scratch repair.</p>
+    </div>
+    <div class="card">
+      <h3>Frame Repair</h3>
+      <p>Precision frame straightening services.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container" id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="sendMessage(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="result"></p>
+</div>
+
+<footer>
+  <p>&copy; 2025 LOGOS Auto Body Repair</p>
+</footer>
+
+<script>
+  function sendMessage(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("result").innerText =
+      "Thank you " + name + "! Your message has been received.";
+
+    document.getElementById("name").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("message").value = "";
+  }
+</script>
+
+</body>
+</html>
